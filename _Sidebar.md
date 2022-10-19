@@ -2,7 +2,7 @@
 
 * 팀
   *  [Worklog](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule)
-  *  
+  *  [Team Rule](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule)
 
 
 
