@@ -4,7 +4,7 @@
 
 <details>
 <summary>팀장 박하늘</summary>
-
+<br>
 + Github address: 
 + Position: 
 + Stack :
@@ -31,7 +31,7 @@
 
 <details>
 <summary>조원 김현구</summary>
-
+<br>
 + Github address: 
 + Position: 
 + Stack :
@@ -58,7 +58,7 @@
 
 <details>
 <summary>조원 신승훈</summary>
-
+<br>
 + Github address: 
 + Position: 
 + Stack :
