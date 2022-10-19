@@ -1,2 +1,2 @@
 Architecture
-<img width="3317" alt="ArchitectureDiagram" src="https://user-images.githubusercontent.com/100093216/196688128-75480018-46ef-462f-b782-a1ae26358cd4.png">
+<img width="3317" alt="Architecture" src="https://user-images.githubusercontent.com/100093216/196688371-eb09b9c0-78b6-4767-998c-086ced80f39d.png">
