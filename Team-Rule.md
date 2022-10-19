@@ -24,9 +24,17 @@
 6. 본문은 50자마다 줄을 바꿔주세요.
 7. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
 
-* 예시
-`Feat: Add get data api function
-!BREAKING CHANGE: change API arguments`
+1. build : build system이나 외부의존성 npm 등에 변경이 있을떄.
+2. ci : CI configuration  files 와 script에 변경이 생겼을때.
+3. docs : documentation에만 변경이 생겼을때.
+4. feat : new feature 이 생겼을떄
+5. fix : bug fix 됬을때
+6. perf : 코드의 퍼포먼스가 높아졌을때
+7. refactor : fix 나 feat이 아닌데 리팩토링으로 코드를 수정했을때
+8. style : while-space, formatting, missing semi-colnes 등 코드의 의미에 영향을 미치지 않는 변화가 생겼을떄.
+9. test : 누락된 테스트를 추가하거나 기존의 테스트를 correcting 하는것.
+`git commit -m ‘fix : some error fixed’`
+
 
 ## Lint 규칙
 
