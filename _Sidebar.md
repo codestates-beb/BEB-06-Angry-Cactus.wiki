@@ -5,7 +5,7 @@
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Worklog">Worklog</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule">Team Rule</li>
       </ul>
-<h2><img src="https://media.istockphoto.com/vectors/content-writing-icon-vector-graphics-vector-id1257231138?s=612x612" width="50" height:"50">기획</h2>
+<h2>기획</h2>
       <ul>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements">Requirements</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema">DB Schema</li>
