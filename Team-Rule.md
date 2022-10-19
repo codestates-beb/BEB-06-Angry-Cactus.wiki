@@ -24,7 +24,7 @@
 
 <br>
 
-### 커밋 메시지 명령리스트
+#### 커밋 메시지 명령리스트
 * build : build system이나 외부의존성 npm 등에 변경이 있을떄.
 * ci : CI configuration  files 와 script에 변경이 생겼을때.
 * docs : documentation에만 변경이 생겼을때.
