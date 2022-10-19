@@ -7,10 +7,7 @@
   *  [Requirements](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements)
   *  [DB schema](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema)
   *  [Prototype](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Prototype)
-  * 
-  * 
-  * 
-  * 
+  
 
 
 
