@@ -8,7 +8,7 @@
   - Body; collections
   - Footer; links
   - MetaMask login
-  - Stack: JavaScript, React, CSS, Web3, Axios, Node, Express, mySQL
+  - Stack: JavaScript, React, CSS, Web3, Axios, Node, Express, MySQL
 ### Recommended (권장)
 - 프로젝트를 통해 달성하기를 권장하는 항목입니다.
 - Frontend
