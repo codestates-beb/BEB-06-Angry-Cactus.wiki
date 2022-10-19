@@ -38,9 +38,9 @@
 `git commit -m ‘fix : some error fixed’`
 
 
-## Lint 규칙
+## ESLint 규칙
 
-semistandard 를 따릅니다.
+https://eslint.org/
 
 주요 규칙
 * space는 두 칸, 탭 사용 x
