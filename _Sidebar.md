@@ -1,6 +1,8 @@
 <h1><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki">Home</h1>
 
-<h2>팀</h2>
+<h2><img src="
+![image](https://user-images.githubusercontent.com/81975217/196607419-d1c70ac4-22f8-44be-b342-90f4e42c519b.png)
+"팀</h2>
       <ul>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Worklog">Worklog</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule">Team Rule</li>
