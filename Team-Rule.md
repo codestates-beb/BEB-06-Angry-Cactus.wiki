@@ -29,11 +29,9 @@
 !BREAKING CHANGE: change API arguments`
 
 ## Lint 규칙
-
 * semistandard 를 따릅니다.
 
 주요 규칙
-
 * space는 두 칸, 탭 사용 x
 * 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
 * var 는 사용하지 않습니다.
