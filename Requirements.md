@@ -2,18 +2,17 @@
 
 ### Bare Minimum (필수)
 _프로젝트에서 **반드시 달성**해야 하는 항목입니다._
-- [https://testnets.opensea.io/](https://testnets.opensea.io/)
-  - OpenSea main page
-  - Header; menu bar + search tool
+- OpenSea main page [https://testnets.opensea.io/](https://testnets.opensea.io/)
+  - Header
+    - Components: menu bar + search tool
+    - Stack: NavBar.js
   - Body; collections
   - Footer; links
   - MetaMask login
   - Stack: JavaScript, React, CSS, Web3, Axios, Node, Express, MySQL
 ### Recommended (권장)
 _프로젝트를 통해 달성하기를 권장하는 항목입니다._
-- Frontend
-  - Routing pages
-- Backend
+- 
   - Transaction pages
 ### Advanced (도전해볼만 합니다)
 _한두개 정도의 도전과제를 선택하세요. 해당 도전 과제를 통해 기술적 성취를 이룰 수 있으며, (기존에 배우지 않았던) 주제에 대한 깊은 연구는 곧 스스로 성장하는 엔지니어를 만들어냅니다._
