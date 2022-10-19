@@ -8,8 +8,9 @@
 <h2>기획</h2>
       <ul>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements">Requirements</li>
-        <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema">DB Schema</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Wireframe">Wireframe</li>
+        <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema">DB Schema</li>
+        <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Architecture">Architecture</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Mockup">Mockup</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Prototype">Prototype</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/API-Document">API Document</li>
