@@ -6,10 +6,14 @@
     <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule">Team-Rule</li>
   </ul>
 <h2>기획</h2>
-  *  [Requirements](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements)
-  *  [DB schema](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema)
-  *  [Prototype](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Prototype)
-  
+  <ul>
+    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements">Requirements</li>
+    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema">Team-DB schema</li>
+    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Prototype">Prototype</li>
+
+  </ul>
+
+
 
 
 
