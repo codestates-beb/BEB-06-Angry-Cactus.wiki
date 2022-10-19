@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki"></h1>
+<h1><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki">Home</h1>
 
 <img src = "https://cdn1.iconfinder.com/data/icons/business-finance-vol-3-39/512/partnership_teamwork_team_cooperation-512.png" width="30" height="30"> 
 
