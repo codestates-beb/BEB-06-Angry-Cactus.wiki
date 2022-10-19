@@ -19,9 +19,8 @@
       <ul>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Prototype">Prototype</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Product">Product</li>
-      </ul>
-<h2><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/References">기술 레퍼런스</h2>
-    
+        <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/References">References</li>
+      </ul>    
     
     
     
