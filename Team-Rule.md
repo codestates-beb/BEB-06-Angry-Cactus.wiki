@@ -29,7 +29,8 @@
 !BREAKING CHANGE: change API arguments`
 
 ## Lint 규칙
-* semistandard 를 따릅니다.
+
+semistandard 를 따릅니다.
 
 주요 규칙
 * space는 두 칸, 탭 사용 x
