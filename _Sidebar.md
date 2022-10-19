@@ -2,8 +2,8 @@
 
 <h1>Team</h1>
   <ul>
-    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Worklog"></li>
-    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule"></li>
+    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Worklog">Worklog</li>
+    <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule">Team-Rule</li>
   </ul>
 * 기획
   *  [Requirements](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements)
