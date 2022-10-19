@@ -49,3 +49,15 @@
 * 키워드 다음엔 스페이스 하나를 띄워주세요.
 * function 생성할때 가급적이면 화살표함수로 작성하는것을 지향해주세요.
 * 세미콜론은 항상 붙혀주세요.
+
+## 브랜치 이름과 형식
+
+master : master.
+
+dev : 무조건 작업은 dev에서
+
+기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 ex) feature/LandingPage, feature/LadingRouter... 이런식으로
+
+머지는 dev Branch 에서 해주고, 오후 9시 master branch 에서 dev branch 머지.
+
+
