@@ -50,16 +50,76 @@
 * function 생성할때 가급적이면 화살표함수로 작성하는것을 지향해주세요.
 * 세미콜론은 항상 붙혀주세요.
 
-## 브랜치 이름과 형식
+## 브랜치 이름과 형식 및 머지
 
 master : master.
 
-dev : 무조건 작업은 dev에서
-기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 ex) feature/LandingPage, feature/LadingRouter... 이런식으로
+dev : 모든 작업은 Dev branch 에서 이루어집니다.
+
+feature/~기능 : 기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 branch 를 따로 만든다.<br> `ex) feature/LandingPage, feature/LadingRouter... 이런식으로`
+
 머지는 dev Branch 에서 해주고, 오후 9시 master branch 에서 dev branch 머지.
+
+## PR 형식
+
+* 코드 컨벤션 잘 지키기.
+* 리뷰 가이드라인 작성, 아주 단순한 변경사항이라도, 그 부분을 볼 필요가 없다면 코멘트를 남겨 리뷰 시간을 줄여주세요.
+* 작업중, 리뷰 가능 여부를 잘 명시해 주세요. 코드 작성중일 때에는 [WIP] Work In Progress 같은 타이틀을 추가.
+
+* pr 제목
+<pre><code>[client] / #number / edit: readme</code></pre>
+
+* pr 본문
+<pre><code>
+### PR 타입(하나 이상의 PR 타입을 선택해주세요)
+-[] 기능 추가
+-[] 기능 삭제
+-[] 버그 수정
+-[] 의존성, 환경 변수, 빌드 관련 코드 업데이트
+
+### 반영 브랜치
+ex) feature/login -> dev
+
+### 변경 사항
+ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
+
+### 테스트 결과
+ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
+</code></pre>
+
+## Issue 형식
+
+* Issue 제목
+<pre><code>[title] / body</code></pre>
+* 아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 본문은 삭제하면됨.
+
+<pre><code>
+### Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
+-[] 기능 추가
+-[] 기능 삭제
+-[] 버그 수정
+-[] 의존성, 환경 변수, 빌드 관련 코드 업데이트
+
+### 상세 내용
+ex) Github 소셜 로그인 기능이 필요합니다.
+
+### 예상 소요 시간
+-[] `0.5h`
+-[] `1h`
+-[] `1.5h`
+-[] `2h`
+-[] `2.5h`
+-[] `3h`
+
+### 라벨
+- 예상 소요 시간: `E: 1h`
+- 그룹: `client`, `server`
+- 긴급도: `High`, `Middle`, `Low`
+
+</code></pre>
 
 ## 변수이름 -Camel-case
 * const a = clientSide;
 
 ## 파일 생성자 이름
-* LandingPage.js
+* LandingPage
