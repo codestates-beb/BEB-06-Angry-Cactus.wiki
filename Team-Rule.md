@@ -52,13 +52,14 @@
 
 ## 브랜치 이름과 형식 및 머지
 
-master : master.
+main : 최종 프로젝트 결과.
 
 dev : 모든 작업은 Dev branch 에서 이루어집니다.
 
-feature/~기능 : 기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 branch 를 따로 만든다.<br> `ex) feature/LandingPage, feature/LadingRouter... 이런식으로`
+feature/~기능 : 기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 branch 를 따로 만든다.<br>
+`ex) feature/LandingPage, feature/LadingRouter... 이런식으로`
 
-머지는 dev Branch 에서 해주고, 오후 9시 master branch 에서 dev branch 머지.
+머지는 1. dev Branch 에서 해주고, 2. 오후 9시 main branch 에서 dev branch 머지.
 
 ## PR 형식
 
