@@ -4,10 +4,25 @@
 
 <details>
 <summary>팀장 박하늘</summary>
-* github address: 
-* Stack
-* Contributons
-  * 
+
++ Github address: 
++ Stack :
++ Contributons : 
+  - **Basic**
+    - 
+    - 
+    - 
+    - 
+  - **Front**
+    - 
+    - 
+    - 
+    - 
+  - **Back**
+    - 
+    - 
+    - 
+    - 
 
 </details>
 
@@ -15,10 +30,50 @@
 
 <details>
 <summary>조원 김현구</summary>
+
++ Github address: 
++ Stack :
++ Contributons : 
+  - **Basic**
+    - 
+    - 
+    - 
+    - 
+  - **Front**
+    - 
+    - 
+    - 
+    - 
+  - **Back**
+    - 
+    - 
+    - 
+    - 
+
 </details>
 
 <br>
 
 <details>
 <summary>조원 신승훈</summary>
+
++ Github address: 
++ Stack :
++ Contributons : 
+  - **Basic**
+    - 
+    - 
+    - 
+    - 
+  - **Front**
+    - 
+    - 
+    - 
+    - 
+  - **Back**
+    - 
+    - 
+    - 
+    - 
+
 </details>
