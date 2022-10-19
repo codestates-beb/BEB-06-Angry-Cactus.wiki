@@ -55,9 +55,6 @@
 master : master.
 
 dev : 무조건 작업은 dev에서
-
 기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 ex) feature/LandingPage, feature/LadingRouter... 이런식으로
-
 머지는 dev Branch 에서 해주고, 오후 9시 master branch 에서 dev branch 머지.
-
 
