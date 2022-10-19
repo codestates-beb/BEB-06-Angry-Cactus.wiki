@@ -1,3 +1,3 @@
-<h1>home</h1>
+# [Home](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki)
 
 
