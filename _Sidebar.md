@@ -14,7 +14,11 @@
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/API-Document">API Document</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Architecture">Architecture</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Mockup">Mockup</li>
+      </ul>
+<h2>제작</h2>
+      <ul>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Prototype">Prototype</li>
+        <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Product">Product</li>
       </ul>
 <h2><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/References">기술 레퍼런스</h2>
     
