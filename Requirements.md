@@ -1,6 +1,7 @@
 # Requirements
 
 ### Bare Minimum (필수)
+
 _프로젝트에서 **반드시 달성**해야 하는 항목입니다._
 - OpenSea main page [https://testnets.opensea.io/](https://testnets.opensea.io/)
   - Header
@@ -12,6 +13,7 @@ _프로젝트에서 **반드시 달성**해야 하는 항목입니다._
   - Stack: JavaScript, React, CSS, Web3, Axios, Node, Express, MySQL
 
 ### Recommended (권장)
+
 _프로젝트를 통해 달성하기를 권장하는 항목입니다._
 - 
   - Transaction pages
