@@ -6,9 +6,9 @@
 <summary>팀장 박하늘</summary>
 
 
-+ Github address: 
-+ Position: 
-+ Stack :
++ Github address: [hanulhanul](https://github.com/hanulhanul)
++ Position: FULLSTACK
++ Stack : React, React-Router, Css, Javascript, Web3, Axios, React-Icon, React-Router-Rom, Node.js, Express, Mysql
 + Contributons : 
   - **Basic**
     - 
@@ -34,9 +34,9 @@
 <summary>조원 김현구</summary>
 
 
-+ Github address: 
-+ Position: 
-+ Stack :
++ Github address: [EthanKIMHG](https://github.com/EthanKIMHG)
++ Position: FULLSTACK
++ Stack : React, React-Router, Css, Javascript, Web3, Axios, React-Icon, React-Router-Rom, Node.js, Express, Mysql
 + Contributons : 
   - **Basic**
     - 
@@ -62,9 +62,9 @@
 <summary>조원 신승훈</summary>
 
 
-+ Github address: 
-+ Position: 
-+ Stack :
++ Github address: [sinsu1004](https://github.com/sinsu1004)
++ Position: FULLSTACK
++ Stack : React, React-Router, Css, Javascript, Web3, Axios, React-Icon, React-Router-Rom, Node.js, Express, Mysql
 + Contributons : 
   - **Basic**
     - 
