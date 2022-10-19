@@ -1,7 +1,6 @@
 # [Home](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki)
 
-
-<img src = "https://cdn1.iconfinder.com/data/icons/business-finance-vol-3-39/512/partnership_teamwork_team_cooperation-512.png">
+<img src = "https://cdn1.iconfinder.com/data/icons/business-finance-vol-3-39/512/partnership_teamwork_team_cooperation-512.png" width="10" height="10">
 # 팀
   *  [Worklog](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Worklog)
   *  [Team Rule](https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Team-Rule)
