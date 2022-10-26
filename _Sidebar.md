@@ -9,7 +9,6 @@
       <ul>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Requirements">Requirements</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Wireframe">Wireframe</li>
-        <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/User-Journey">User Journey</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/DB-schema">DB Schema</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/API-Document">API Document</li>
         <li><a href="https://github.com/codestates-beb/BEB-06-FIRST-08/wiki/Architecture">Architecture</li>
