@@ -2,11 +2,11 @@
 
 ### Bare Minimum (필수)
 _프로젝트에서 **반드시 달성**해야 하는 항목입니다._
-- [https://testnets.opensea.io/](https://testnets.opensea.io/)
+- https://opensea.io/
 - OpenSea 메인 페이지
-  - 검색 기능
-  - 지갑 로그인 기능
-  - NFT 렌더링 기능
+  - 검색 기능.
+  - 지갑 로그인 기능.
+  - 첫 렌더링시, NFT 렌더링 기능.
 
 ### Recommended (권장)
 _프로젝트를 통해 달성하기를 권장하는 항목입니다._
