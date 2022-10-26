@@ -8,5 +8,9 @@
 
 **[web3.js]** docs :<br> v4 https://docs.web3js.org/ <br>v3 https://web3js.readthedocs.io/en/v3.0.0-rc.5/index.html# 
 
+**[NFT.storage]** : https://nft.storage/
 
-ipfs
+# API Reference
+
+<span>/call/nftload : DB에 저장된 NFT를 불러옵니다.</span> <br>
+<span>/call/mint : NFT 민팅시 사용합니다.</span>
