@@ -35,19 +35,19 @@
 
 
 + Github address: [EthanKIMHG](https://github.com/EthanKIMHG)
-+ Position: FULLSTACK
++ Position: FRONT END
 + Stack : React, React-Router, Css, Javascript, Web3, Axios, React-Icon, React-Router-Rom, Node.js, Express, Mysql
 + Contributons : 
   - **Basic**
-    - 
-    - 
-    - 
-    - 
+    - SR 기획
+    - DB Schema
+    - 페이지 구성
+    - Git hub wiki 작성.
   - **Front**
-    - 
-    - 
-    - 
-    - 
+    - MainPage, CreatePage 구현
+    - Header, Section1, Section2, Footer 구현
+    - Context API 구현
+    - NFT 민팅시, 데이터베이스로 NFT 저장.
   - **Back**
     - 
     - 
