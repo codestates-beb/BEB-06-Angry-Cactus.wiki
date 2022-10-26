@@ -66,20 +66,20 @@
 + Position: FULLSTACK
 + Stack : React, React-Router, Css, Javascript, Web3, Axios, React-Icon, React-Router-Rom, Node.js, Express, Mysql
 + Contributons : 
-  - **Basic**
-    - 
-    - 
-    - 
-    - 
+ - **Basic**
+    - SR 기획
+    - DB Schema
+    - Git hub wiki 작성
+    - NFT contract 작성
+    - goerli 테스트 네트워크에 contract 생성
   - **Front**
-    - 
-    - 
-    - 
+    - IPFS 저장 기능
+    - mint 기능(web3통신)
+    - alert,roding,sucess 이벤트 구현
     - 
   - **Back**
-    - 
-    - 
-    - 
-    - 
-
+    - 서버 사이드(All)
+    - nft load 컨트롤러(nft 정보 전송)
+    - nft mint 컨트롤러(nft 정보 요청, nft 정보 DB업로드)
 </details>
+
